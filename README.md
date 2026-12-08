@@ -47,12 +47,12 @@ Total: **42,978** lines of code across **213** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-07 | 0 | 0 | 1 | 0 | 2 | 0 |
-| last180d | 2026-06-09 | 7 | 10 | 12 | 1 | 16 | 17 |
-| 360d | 2025-12-11 | 47 | 59 | 13 | 29 | 24 | 173 |
-| last720d | 2024-12-16 | 47 | 59 | 13 | 29 | 24 | 174 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-09 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last180d | 2026-06-11 | 6 | 9 | 12 | 1 | 15 | 17 |
+| 360d | 2025-12-13 | 47 | 59 | 13 | 29 | 24 | 173 |
+| last720d | 2024-12-18 | 47 | 59 | 13 | 29 | 24 | 174 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for lazyjira lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:11:41Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:31:08Z._
